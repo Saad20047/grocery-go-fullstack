@@ -1,0 +1,20 @@
+# Root / Environment Files
+.env
+.env.*
+*.log
+.DS_Store
+node_modules/
+
+# Backend Specific (grocery-go-backend)
+/grocery-go-backend/node_modules/
+/grocery-go-backend/dist/
+/grocery-go-backend/.env
+
+# Frontend Specific (grocerygo)
+/grocerygo/.dart_tool/
+/grocerygo/.flutter-plugins
+/grocerygo/.flutter-plugins-dependencies
+/grocerygo/.packages
+/grocerygo/.pub-cache/
+/grocerygo/.pub/
+/grocerygo/build/
